@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VEXORA - Digital Store</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:sans-serif;background:#0a0a12;color:#fff;text-align:center}
+header{padding:20px}
+header img{width:100%;max-width:450px;border-radius:20px}
+h1{margin:5px 0;font-size:28px}
+h1 span{color:#a855f7}
+.sub{color:#aaa;margin-bottom:15px}
+.badge{background:#a855f7;padding:6px 14px;border-radius:20px;font-size:13px;display:inline-block}
+.pay{background:#14141f;border:2px solid #ffcc00;border-radius:18px;margin:15px;padding:15px}
+.pay h2{margin:0 0 10px;color:#ffcc00;font-size:19px}
+.pay .num{font-size:24px;font-weight:bold;letter-spacing:1px;direction:ltr}
+.pay .name{color:#aaa;margin-top:5px}
+.pay .copy{background:#ffcc00;color:#000;border:none;padding:9px 18px;border-radius:10px;font-weight:bold;margin-top:10px}
+.search{width:90%;max-width:400px;padding:12px;border-radius:12px;border:1px solid #333;background:#16161f;color:#fff;margin:15px}
+.cats{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:10px}
+.cats span{background:#1c1c28;border:1px solid #a855f7;padding:8px 14px;border-radius:20px;font-size:13px}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;padding:20px}
+.card{background:#14141f;width:165px;border-radius:18px;padding:15px;border:1px solid #2a2a3a}
+.card .icon{font-size:35px}
+.card h3{margin:10px 0 5px;font-size:16px}
+.card p{color:#aaa;font-size:12px;margin:0}
+.price{color:#00ff88;font-weight:bold;margin:10px 0;font-size:17px}
+.btn{display:block;background:#25D366;color:#fff;text-decoration:none;padding:11px;border-radius:12px;font-weight:bold}
+footer{padding:25px;color:#aaa;font-size:13px;line-height:1.8}
+footer a{color:#25D366;text-decoration:none;font-weight:bold}
+.wa{position:fixed;bottom:15px;left:15px;right:15px;background:#25D366;color:#fff;padding:14px;border-radius:15px;text-decoration:none;font-weight:bold;z-index:99}
+</style>
+</head>
+<body>
+<header>
+<img src="logo.jpg">
+<h1>VEXORA <span>DIGITAL STORE</span></h1>
+<div class="sub">بطاقات • اشتراكات • خدمات رقمية | توصيل فوري</div>
+<div class="badge">🔥 تسليم فوري 24/7</div>
+</header>
+
+<div class="pay">
+<h2>💳 الدفع عن طريق سوبركي فقط</h2>
+<div class="num">0773 777 6634</div>
+<div class="name">باسم: AHMED HAYDER</div>
+<button class="copy" onclick="navigator.clipboard.writeText('07737776634');this.innerText='تم النسخ ✅'">📋 نسخ الرقم</button>
+<div style="font-size:12px;color:#aaa;margin-top:8px">حول المبلغ ثم دز صورة التحويل واتساب</div>
+</div>
+
+<input class="search" placeholder="ابحث عن بطاقة... مثلاً ايتونز">
+
+<div class="cats"><span>الكل</span><span>🍏 ايتونز</span><span>▶️ كوكل بلي</span><span>🎮 بلايستيشن</span><span>💻 ستيم</span><span>🎬 نتفليكس</span></div>
+
+<div class="grid">
+<div class="card"><div class="icon">🍏</div><h3>ايتونز امريكي 10$</h3><p>تسليم فوري - كود اصلي</p><div class="price">16,000 د.ع</div><a class="btn" href="https://wa.me/9647737776634?text=اريد ايتونز امريكي 10$ - راح احول سوبركي">اطلب واتساب</a></div>
+<div class="card"><div class="icon">▶️</div><h3>كوكل بلي 10$</h3><p>تسليم فوري - كود اصلي</p><div class="price">16,000 د.ع</div><a class="btn" href="https://wa.me/9647737776634?text=اريد كوكل بلي 10$ - راح احول سوبركي">اطلب واتساب</a></div>
+<div class="card"><div class="icon">🎮</div><h3>بلايستيشن ستور 10$</h3><p>ستور امريكي - فوري</p><div class="price">16,500 د.ع</div><a class="btn" href="https://wa.me/9647737776634?text=اريد بلايستيشن 10$ - راح احول سوبركي">اطلب واتساب</a></div>
+<div class="card"><div class="icon">🟢</div><h3>اكس بوكس 10$</h3><p>كود رقمي - فوري</p><div class="price">16,000 د.ع</div><a class="btn" href="https://wa.me/9647737776634?text=اريد اكس بوكس 10$ - راح احول سوبركي">اطلب واتساب</a></div>
+<div class="card"><div class="icon">💻</div><h3>ستيم والت 10$</h3><p>كود عالمي - فوري</p><div class="price">16,000 د.ع</div><a class="btn" href="https://wa.me/9647737776634?text=اريد ستيم 10$ - راح احول سوبركي">اطلب واتساب</a></div>
+<div class="card"><div class="icon">🎬</div><h3>نتفليكس شهر</h3><p>حساب خاص - ضمان كامل</p><div class="price">12,000 د.ع</div><a class="btn" href="https://wa.me/9647737776634?text=اريد نتفليكس شهر - راح احول سوبركي">اطلب واتساب</a></div>
+<div class="card"><div class="icon">📺</div><h3>شاهد VIP شهر</h3><p>حساب خاص - فوري</p><div class="price">8,000 د.ع</div><a class="btn" href="https://wa.me/9647737776634?text=اريد شاهد VIP - راح احول سوبركي">اطلب واتساب</a></div>
+<div class="card"><div class="icon">💬</div><h3>ديسكورد نيترو شهر</h3><p>اشتراك رسمي</p><div class="price">14,000 د.ع</div><a class="btn" href="https://wa.me/9647737776634?text=اريد ديسكورد نيترو - راح احول سوبركي">اطلب واتساب</a></div>
+</div>
+
+<footer>
+© 2026 VEXORA Store<br>
+الدفع: سوبركي فقط - 07737776634 باسم AHMED HAYDER<br>
+للطلبات: <a href="https://wa.me/9647737776634">07737776634</a><br>
+للدعم: <a href="https://wa.me/9647848550922">07848550922</a>
+</footer>
+<a class="wa" href="https://wa.me/9647737776634">💬 اطلب الآن عبر واتساب</a>
+<br><br><br>
+</body>
+</html>
